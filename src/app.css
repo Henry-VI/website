@@ -1,5 +1,0 @@
-@import "tailwindcss";
-
-:root {
-  @apply bg-black text-white text-center;
-}
